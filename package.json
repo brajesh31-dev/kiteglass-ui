@@ -1,0 +1,42 @@
+{
+  "name": "@brajesh31-dev/kiteglass-ui",
+  "version": "1.0.0",
+  "description": "Interactive alpine workshop controls",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kiteglass-ui.git"
+  },
+  "exports": {
+    ".": "./kiteglass-ui.js",
+    "./bridle-pad": "./bridle-pad/bridle-pad.js",
+    "./gust-limit": "./gust-limit/gust-limit.js",
+    "./line-reel": "./line-reel/line-reel.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs",
+    "build": "node tools/build.mjs",
+    "test:packages": "node tools/verify-packages.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "files": [
+    "kiteglass-ui.js",
+    "LICENSE",
+    "README.md",
+    "bridle-pad/bridle-pad.js",
+    "gust-limit/gust-limit.js",
+    "line-reel/line-reel.js"
+  ]
+}
