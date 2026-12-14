@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/kiteglass-ui-line-reel",
+  "version": "1.0.0",
+  "description": "Wind or release line in five-meter increments, with a following thread guide.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kiteglass-ui.git",
+    "directory": "line-reel"
+  },
+  "exports": {
+    ".": "./line-reel.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "line-reel.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
