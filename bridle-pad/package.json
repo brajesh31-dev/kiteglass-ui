@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/kiteglass-ui-bridle-pad",
+  "version": "1.0.0",
+  "description": "Five-position two-dimensional bridle placement with a constrained drag and native select.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kiteglass-ui.git",
+    "directory": "bridle-pad"
+  },
+  "exports": {
+    ".": "./bridle-pad.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bridle-pad.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
