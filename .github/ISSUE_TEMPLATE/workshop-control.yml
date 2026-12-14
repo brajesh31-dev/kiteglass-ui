@@ -1,0 +1,22 @@
+name: Workshop control problem
+description: Report a Kiteglass interaction, accessibility, or package bug.
+title: "[Bug]: "
+body:
+  - type: dropdown
+    id: control
+    attributes:
+      label: Affected control
+      options:
+        - Bridle Pad
+        - Gust Limit
+        - Line Reel
+        - Gallery or package
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected behavior, and observed behavior
+      description: Include the route, version, device/input type and reduced-motion setting.
+    validations:
+      required: true
