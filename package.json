@@ -9,6 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/kiteglass-ui.git"
   },
+  "homepage": "https://brajesh31-dev.github.io/kiteglass-ui/",
   "exports": {
     ".": "./kiteglass-ui.js",
     "./bridle-pad": "./bridle-pad/bridle-pad.js",
@@ -34,6 +35,7 @@
   "files": [
     "kiteglass-ui.js",
     "LICENSE",
+    "NOTICE",
     "README.md",
     "bridle-pad/bridle-pad.js",
     "gust-limit/gust-limit.js",
