@@ -1,0 +1,28 @@
+{
+  "name": "@brajesh31-dev/kiteglass-ui-gust-limit",
+  "version": "1.0.0",
+  "description": "Compare four fictional gust samples with a native alert threshold.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/kiteglass-ui.git",
+    "directory": "gust-limit"
+  },
+  "exports": {
+    ".": "./gust-limit.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "gust-limit.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
