@@ -116,6 +116,19 @@ try{
         if(cfg.reducedMotion==='reduce')assert.equal(await el.locator('.guide').evaluate(e=>getComputedStyle(e).transitionDuration),'0s');
       }
     }
+    await page.goto(origin+'/examples/workshop-card/');
+    const settings=page.locator('#settings');
+    assert.match(await settings.textContent(),/Socket Neutral · Demo threshold 53 · Reel display 20 m/);
+    const select=page.locator('kiteglass-bridle-pad').locator('select');
+    await select.selectOption('lift');
+    assert.match(await settings.textContent(),/Socket Lift · Demo threshold 53 · Reel display 20 m/);
+    await page.locator('kiteglass-line-reel').getByRole('button',{name:'Wind 5 m'}).click();
+    assert.match(await settings.textContent(),/Socket Lift · Demo threshold 53 · Reel display 25 m/);
+    await page.evaluate(()=>{window.cardEvents=0;document.addEventListener('kiteglass-change',()=>window.cardEvents++)});
+    await page.getByRole('button',{name:'Restore sample'}).click();
+    assert.match(await settings.textContent(),/Socket Neutral · Demo threshold 53 · Reel display 20 m/);
+    assert.equal(await page.evaluate(()=>window.cardEvents),0);
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
     assert.deepEqual(errors,[]);
     console.log('Kiteglass '+cfg.width+' px ('+cfg.reducedMotion+'): gallery + 3 routes, native input, real 2D snap/rollback, motion stages and event parity');
     await page.close();
