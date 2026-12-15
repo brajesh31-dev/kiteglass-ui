@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshop card · Kiteglass UI</title>
+<link rel="stylesheet" href="./workshop-card.css"><script type="module" src="./workshop-card.js"></script></head>
+<body><main>
+<header><a href="../../">Back to Kiteglass</a><p class="flag">Kiteglass / bench card 01</p><h1>Workshop card</h1><p>Keep a note of the three original demonstration controls. Their values describe this page, not a real kite or operating limits.</p></header>
+<div class="tools"><section aria-labelledby="socket"><h2 id="socket">Choose a demonstration socket</h2><kiteglass-bridle-pad></kiteglass-bridle-pad></section>
+<section aria-labelledby="range"><h2 id="range">Move the printed range</h2><kiteglass-gust-limit></kiteglass-gust-limit></section>
+<section aria-labelledby="reel"><h2 id="reel">Turn the display reel</h2><kiteglass-line-reel></kiteglass-line-reel></section></div>
+<section aria-labelledby="card"><p class="flag">Accepted demo settings</p><h2 id="card">Review the card</h2><output id="settings" aria-live="polite" aria-atomic="true" role="status">Preparing the workshop card…</output>
+<p>Canceling a socket preview leaves this accepted record unchanged. These values do not control connected equipment and are not safety guidance.</p>
+<button id="restore" type="button">Restore sample</button><button id="print" type="button">Print demo card</button>
+</section></main></body></html>
