@@ -27,7 +27,7 @@
     "playwright": "1.66.0"
   },
   "scripts": {
-    "test": "node --test tests/contracts.test.mjs",
+    "test": "node --test tests/*.test.mjs",
     "build": "node tools/build.mjs",
     "test:packages": "node tools/verify-packages.mjs",
     "test:browser": "node tools/browser-test.mjs"
