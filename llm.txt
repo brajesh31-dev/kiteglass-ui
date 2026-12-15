@@ -1,7 +1,3 @@
 # Kiteglass UI
 
-Three original kite-workshop browser controls.
-
-- [Bridle Pad](bridle-pad/README.md): Five-position two-dimensional bridle placement with a constrained drag and native select.
-- [Gust Limit](gust-limit/README.md): Compare four fictional gust samples with a native alert threshold.
-- [Line Reel](line-reel/README.md): Wind or release line in five-meter increments, with a following thread guide.
+See the maintained [reader index](llms.txt).
